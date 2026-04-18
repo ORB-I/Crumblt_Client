@@ -1,0 +1,51 @@
+[package]
+name = "crumblt-client"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# Graphics and Windowing
+winit = "0.29"
+wgpu = "0.19"
+pollster = "0.3"
+bytemuck = { version = "1.14", features = ["derive"] }
+
+# UI
+egui = "0.27"
+egui-wgpu = "0.27"
+egui-winit = "0.27"
+
+# HTTP Client
+reqwest = { version = "0.11", features = ["json", "blocking"] }
+tokio = { version = "1.35", features = ["full"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# URL Parsing
+url = "2.5"
+
+# Secure Storage
+keyring = "2.3"
+base64 = "0.21"
+
+# Scripting
+mlua = { version = "0.9", features = ["luajit", "vendored"] }
+
+# Networking
+tokio-tungstenite = "0.21"
+futures-util = "0.3"
+uuid = { version = "1.6", features = ["v4", "serde"] }
+
+# Math
+glam = "0.25"
+nalgebra = "0.32"
+
+# Utilities
+anyhow = "1.0"
+log = "0.4"
+env_logger = "0.10"
+chrono = "0.4"
+parking_lot = "0.12"
+
+# Async runtime for networking
+once_cell = "1.19"
